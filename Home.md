@@ -4,14 +4,14 @@ IML 400: Creative Coding for the Web
 ### University of Southern California
 ### Media Arts and Practice 
 
-_Fall 2016_    
+_Fall 2017_    
 _4 units_  
-_Thursdays, August 25 - December 1, 5:00 - 7:50 PM_  
+_Thursdays, January 12 - April 27, 5:00 - 7:50 PM_  
 _SCI L105_  
 
 __Professor:__ _Dr. Rhazes Spell_  
 __Email:__ rspell {at} usc {dot} edu  
-__Office Hours:__  
+__Office Hours:__  _Thursdays, 4:00 - 5:00 PM_
 
 ## Introduction
 
@@ -41,5 +41,5 @@ You will accomplish these goals through lectures and exercises covering the foll
 * Use project planning software to plan and execute a moderately complex design project  
 
 ## Quick Links
-* [Syllabus](https://github.com/trojanmediaarts/iml400/wiki/Syllabus)  
-* [Schedule](https://github.com/trojanmediaarts/iml400/wiki/Syllabus#weekly-schedule)  
+* [Syllabus](https://github.com/trojanmediaarts/IML400-S17/wiki/Syllabus)  
+* [Schedule](https://github.com/trojanmediaarts/IML400-S17/wiki/Syllabus#weekly-schedule)  
