@@ -4,7 +4,7 @@ IML 400: Creative Coding for the Web
 ### University of Southern California
 ### Media Arts and Practice 
 
-_Fall 2016_    
+_Fall 2017_    
 _4 units_  
 _Thursdays, August 25 - December 1, 5:00 - 7:50 PM_  
 _SCI L105_  
