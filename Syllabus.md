@@ -41,26 +41,172 @@ You will accomplish these goals through lectures and exercises covering the foll
 * Use project planning software to plan and execute a moderately complex design project  
 * Use Design Research principles to formulate a strong project concept
 
-## Grading
 
-#### Attendance (10%)
+## Assignments + Assessments 
 
-Attendance in the class is mandatory. If you are unable to attend class please notify in advance and we can make alternative arrangements if necessary. This is an interactive class, not a lecture! As such it is important that you be present (physically and mentally) in class. You will get much more from the class by coming to class prepared and prepared to contribute to the discussion by asking questions, posing solutions and providing insightful critiques.
+### Mini-Assignments / 30% / _due throughout semester_ 
 
-#### Participation and community building ( 20% )
+#### Creative Web Discovery / 5% / _due throughout semester_ 
+Throughout the semester you will find 5 interesting web sites / applications to review. You can micro-blog about these using whatever platform you would like (Pinterest, Tumblr, others?) or you can host the write-up on your website. The write-up should describe what the site is and why you find it compelling.  
 
-You will have to present one report and informal presentation during the semester. In addition you will be reading and posing questions from the reading assignments. This work will be documented on the course wiki and assessed. The purpose of documenting your work on the wiki is to build the course knowledge base and foster discussions in class. 
+If you use an external site you must have a link from your course site to the external content.  Each week you will have the opportunity to do an informal presentation of what you have found to the class.  
 
-#### Homework ( 30% )
+You may not repeat a site that has already been done!
 
-Most weeks of the semester there will be a homework assignment. The homework will either extend work that we have begun in the class workshop or will build off of concepts covered in the lecture and workshop. The homework are your opportunity to expand your skills and practice new techniques. In general, you will be assessed on your level of effort more than the fit and finish of the final product except where noted.
+#### W3 CSS Cheatsheet / 5% / _due week 2_
+This is a group project
 
-#### Final Project (40%)
+#### Spirit Animal CSS / 10% / _due week 4_
+
+#### Processing Interactive Sketch / 10% / _due week 7_
+
+
+### Homepage / 10% / _Due Varies, Final version May 5th end of day_
+
+Your course home page will be the place to display all of your work from the semester. Your homepage will be assessed according to the criteria of web design that we have discussed during the term, information presentation, navigation, visual design and layout, etc.
+
+### Midterm Project / 30% / _Due Week 9, March 9th in class_
+This is a group project. You will design a spirit animal totem with a user interface to control the visual configuration of your spirit animal.
+
+
+#### Final Project / 30% / _Due Finals Week, TBD_ /
 
 For the final project you will be conceptualizing, planning, designing and building a web application. In this project the process is as important as the final product. The project timeline is organized with a series of assessed stages to encourage you to follow a good design process. We will be working on the final project and critiquing milestone deliverables in class.
 
 
+## Schedule 
 
+###Overview
+
+The course will be divided into 3, approximately 5 week, modules.  Module 1, Introduction to HTML and CSS and Module 2, Introduction to Procedural Thinking through Javascript build on one another for the final module in which you will be building a mini-website.
+
+Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignment or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.
+
+## Weekly Schedule
+
+Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.    
+
+### MODULE - Design and Experience
+
+### Weeks 1 - 4: CSS Redux and Extension
+* W3 CSS framework
+* CSS Shapes
+* Information organization and user experience design
+* Designing 
+
+### Weeks 5 - 9: Programming and Interactivity
+* Drawing and animating on the web with P5.js
+* Interaction
+* P5 and the HTML DOM
+
+### Weeks 10 - 12: Accessing Web Services
+* Accessing Spotify and other web services
+* D3.js (advanced)
+
+### Weeks 13 - 15: Final Project
+* Project planning and management
+* Design research 
+
+
+
+### Week 1 (1/12): Introduction and Setup
+
+* Course introduction
+* Course setup
+* Skills Assessment
+* W3 CSS Introduction
+* HTML/CSS review
+
+_Workshop:_ W3 Cheatsheet  
+
+### Week 2: (1/19) Programming 101 
+
+* Introduction to logic
+* Program flow
+* Variables
+* Functions
+
+### Week 3: (1/26) Programming 102 
+
+* Arrays
+* DOM
+* CSS Shapes Styling
+
+### Week 4: (2/2) Programming 103 
+
+* Javascript Objects
+* jQuery and the DOM
+
+### Week 5: (2/9) Programming 103.2 jQuery 
+
+* jQuery plugins
+
+### MODULE - APIs and Networking
+
+### Week 6: (2/16) Objects & APIs
+
+* Review Javascript Objects
+* JSON 
+* API introduction
+
+### Week 7: (2/23) APIs
+
+* Curating web APIs
+
+### MODULE - Graphics
+
+### Week 8: (3/2) Graphics and SVG
+
+* Introducing SVG
+* Introducing D3
+
+### Week 9: (3/9) Graphics and the Canvas
+
+* Introducing the Canvas
+* Native canvas drawing
+* P5js drawing
+
+### MODULE - Net Art
+
+### (3/16) SPRING BREAK
+
+### Week 10 (3/23)
+
+* Aesthetics of Net Art
+* Criticality and Net Art
+	* Structural critique
+	* Social critique
+* Introduce Final Project
+
+### MODULE - UX
+
+### Week 11: (3/30) User Experience
+
+* Introduction to User Experience
+* Design principles of effective user interface
+
+### Week 12: (4/6) User Experience
+
+* UX Design principles continued 
+* UI Frameworks (Bootstrap, React)
+
+### Week 13: (4/13)
+
+* Studio time
+
+### NO CLASS November 24: Thanksgiving Holiday 
+
+### Week 14: (4/20)
+
+
+### Week 14: (4/27)
+
+In class critiques 1-on-1
+
+Studio time WIP review and presentation ( 5 minutes present; 5 minutes critique) studio time
+
+
+### Finals Week, Date TBD
 
 
 ## Policies
@@ -118,150 +264,6 @@ assignments, software tutorials, project assets, parameters and upload
 instructions, peer review processes and open source alternatives to
 professional-level software used in the IML curriculum. Further details are
 available on the course wiki.
-
-
-## Schedule 
-
-###Overview
-
-The course will be divided into 3, approximately 5 week, modules.  Module 1, Introduction to HTML and CSS and Module 2, Introduction to Procedural Thinking through Javascript build on one another for the final module in which you will be building a mini-website.
-
-Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignment or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.
-
-## Weekly Schedule
-
-Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.    
-
-### MODULE - DOM / Programming
-
-
-
-### Week 1 (8/25): Introduction and Setup
-
-* Course introduction
-* Course setup
-* Skills Assessment
-* HTML/CSS review
-
-
-
-
-### Week 2: (9/1) Programming 101 
-
-* Introduction to logic
-* Program flow
-* Variables
-* Functions
-
-
-
-
-
-
-### Week 3: (9/8) Programming 102 
-
-* Arrays
-* DOM
-* CSS Shapes Styling
-
-
-
-
-
-
-### Week 4: (9/15) Programming 103 
-
-* Javascript Objects
-* jQuery and the DOM
-
-
-
-
-
-
-
-
-### Week 5: (9/22) Programming 103.2 jQuery 
-
-* jQuery plugins
-
-
-
-
-### MODULE - APIs and Networking
-
-### Week 6: (9/29) Objects & APIs
-
-* Review Javascript Objects
-* JSON 
-* API introduction
-
-
-
-
-
-### Week 7: (10/6) APIs
-
-* Curating web APIs
-
-
-### MODULE - Graphics
-
-### Week 8: (10/13) Graphics and SVG
-
-* Introducing SVG
-* Introducing D3
-
-
-
-
-### Week 9: (10/20) Graphics and the Canvas
-
-* Introducing the Canvas
-* Native canvas drawing
-* P5js drawing
-
-
-### MODULE - Net Art
-
-### Week 10: (10/27) Net Art
-
-* Aesthetics of Net Art
-* Criticality and Net Art
-	* Structural critique
-	* Social critique
-* Introduce Final Project
-
-### MODULE - UX
-
-### Week 11: (11/3) User Experience
-
-* Introduction to User Experience
-* Design principles of effective user interface
-
-### Week 12: (11/10) User Experience
-
-* UX Design principles continued 
-* UI Frameworks (Bootstrap, React)
-
-
-### MODULE - Final Projects
-
-### Week 13: (11/17)
-
-* Studio time
-
-### NO CLASS November 24: Thanksgiving Holiday 
-
-### Week 14: (12/1)
-
-In class critiques 1-on-1
-
-Studio time WIP review and presentation ( 5 minutes present; 5 minutes critique) studio time
-
-
-### Finals Week, Date TBD
-
 
 
 ## Tools
