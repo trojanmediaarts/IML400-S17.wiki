@@ -66,15 +66,9 @@ For the final project you will be conceptualizing, planning, designing and build
 
 ###Overview
 
-The course will be divided into 3, approximately 5 week, modules.  Module 1, Introduction to HTML and CSS and Module 2, Introduction to Procedural Thinking through Javascript build on one another for the final module in which you will be building a mini-website.
-
-Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignment or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.
-
-## Weekly Schedule
+Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignment or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.  
 
 Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.    
-
-### MODULE - Design and Experience
 
 ### Weeks 1 - 4: CSS Redux and Extension
 * W3 CSS framework
@@ -94,105 +88,6 @@ Note I may make changes to the content of the class during the semester to impro
 ### Weeks 13 - 15: Final Project
 * Project planning and management
 * Design research 
-
-
-
-### Week 1 (1/12): Introduction and Setup
-
-* Course introduction
-* Course setup
-* Skills Assessment
-* W3 CSS Introduction
-* HTML/CSS review
-
-_Workshop:_ W3 Cheatsheet  
-
-### Week 2: (1/19) Programming 101 
-
-* Introduction to logic
-* Program flow
-* Variables
-* Functions
-
-### Week 3: (1/26) Programming 102 
-
-* Arrays
-* DOM
-* CSS Shapes Styling
-
-### Week 4: (2/2) Programming 103 
-
-* Javascript Objects
-* jQuery and the DOM
-
-### Week 5: (2/9) Programming 103.2 jQuery 
-
-* jQuery plugins
-
-### MODULE - APIs and Networking
-
-### Week 6: (2/16) Objects & APIs
-
-* Review Javascript Objects
-* JSON 
-* API introduction
-
-### Week 7: (2/23) APIs
-
-* Curating web APIs
-
-### MODULE - Graphics
-
-### Week 8: (3/2) Graphics and SVG
-
-* Introducing SVG
-* Introducing D3
-
-### Week 9: (3/9) Graphics and the Canvas
-
-* Introducing the Canvas
-* Native canvas drawing
-* P5js drawing
-
-### MODULE - Net Art
-
-### (3/16) SPRING BREAK
-
-### Week 10 (3/23)
-
-* Aesthetics of Net Art
-* Criticality and Net Art
-	* Structural critique
-	* Social critique
-* Introduce Final Project
-
-### MODULE - UX
-
-### Week 11: (3/30) User Experience
-
-* Introduction to User Experience
-* Design principles of effective user interface
-
-### Week 12: (4/6) User Experience
-
-* UX Design principles continued 
-* UI Frameworks (Bootstrap, React)
-
-### Week 13: (4/13)
-
-* Studio time
-
-### NO CLASS November 24: Thanksgiving Holiday 
-
-### Week 14: (4/20)
-
-
-### Week 14: (4/27)
-
-In class critiques 1-on-1
-
-Studio time WIP review and presentation ( 5 minutes present; 5 minutes critique) studio time
-
 
 ### Finals Week, Date TBD
 
