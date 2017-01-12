@@ -1,48 +1,16 @@
 **[[Home]]**
  
-**[[Student Reports | Student Report Signup]]**  
-* [Net Art](https://github.com/trojanmediaarts/iml400/wiki/Student-Reports#internet-artists)
-* [Apps](https://github.com/trojanmediaarts/iml400/wiki/Student-Reports#web-apps)
-* [Design](https://github.com/trojanmediaarts/iml400/wiki/Student-Reports#good-design)
+**[[Creative Web Discovery ]]**  
 
 **[[Syllabus]]** 
-   * *[Weekly Schedule](https://github.com/trojanmediaarts/iml400/wiki/Syllabus#weekly-schedule)*  
+   * *[Weekly Schedule](https://github.com/trojanmediaarts/IML400-S17/wiki/Syllabus#weekly-schedule)*  
   
 **[[Resources]]**  
   
-**[Tools](https://github.com/trojanmediaarts/iml400/wiki/Syllabus#tools)**
+**[Tools](https://github.com/trojanmediaarts/IML400-S17/wiki/Syllabus#tools)**
 
 *Week 1*
 * [[Week 1 Notes]]  
 * [[Assignment | Week 1 Assignment]]
 * [[Reading | Week 1 Reading]]
 * [[Resources | Week 1 Resources]]
-
-*Week 2*
-* [[Week 2 Notes]]  
-* [[Assignment | Week 2 Assignment]]
-* [[Reading | Week 2 Reading]]
-* [[Resources | Week 2 Resources]]
-
-*Week 3*
-* [[Week 3 Slides]]  
-* [[Assignment | Week 3 Assignment]]
-* [[Resources | Week 3 Resources]]
-
-*Week 4*
-* [[Week 4 Slides]]  
-* [[Assignment | Week 4 Assignment]]
-* [[Resources | Week 4 Resources]]
-
-*Week 5*
-* [[Spirit Animal CSS]]
-* [[Spirit Animal HTML]]
-
-*Week 6*
-* [[Week 6 Slides]]
-* [[Assignment | Week 6 Assignment]]
-* [[Resources | Week 6 Resources]]
-
-
-  
-
