@@ -25,21 +25,9 @@ Lecture/Discussion time will serve to study the web as a medium from historical,
 
 At the end of this course you should:
 
-* Have developed project planning and execution skills
-* Have more familiarity with contemporary web developement practices
+* Have more familiarity with contemporary web development practices
 * Be able to conceptualize and implement a web based design intervention ( from concept to information presentation, interactive experience)
-* Have a deeper understanding of network media as a platform for expression, intervention and social agency, critical engagement
-
-
-
-#### Objectives
-
-You will accomplish these goals through lectures and exercises covering the following objectives:
-
-* Be able to configure and run a web server
-* Implement web pages with good technical architecture 
-* Use project planning software to plan and execute a moderately complex design project  
-* Use Design Research principles to formulate a strong project concept
+* Have a deeper understanding of network media as a platform for expression
 
 
 ## Assignments + Assessments 
