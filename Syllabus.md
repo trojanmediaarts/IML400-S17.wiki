@@ -30,6 +30,35 @@ At the end of this course you should:
 * Have a deeper understanding of network media as a platform for expression
 
 
+## Schedule 
+
+###Overview
+
+Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignment or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.  
+
+Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.    
+
+### Weeks 1 - 4: CSS Redux and Extension
+* W3 CSS framework
+* CSS Shapes
+* Information organization and user experience design
+* Designing 
+
+### Weeks 5 - 9: Programming and Interactivity
+* Drawing and animating on the web with P5.js
+* Interaction
+* P5 and the HTML DOM
+
+### Weeks 10 - 12: Accessing Web Services
+* Accessing Spotify and other web services
+* D3.js (advanced)
+
+### Weeks 13 - 15: Final Project
+* Project planning and management
+* Design research 
+
+### Finals Week, Date TBD
+
 ## Assignments + Assessments 
 
 ### Mini-Assignments / 30% / _due throughout semester_ 
@@ -60,37 +89,6 @@ This is a group project. You will design a spirit animal totem with a user inter
 #### Final Project / 30% / _Due Finals Week, TBD_ /
 
 For the final project you will be conceptualizing, planning, designing and building a web application. In this project the process is as important as the final product. The project timeline is organized with a series of assessed stages to encourage you to follow a good design process. We will be working on the final project and critiquing milestone deliverables in class.
-
-
-## Schedule 
-
-###Overview
-
-Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignment or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.  
-
-Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.    
-
-### Weeks 1 - 4: CSS Redux and Extension
-* W3 CSS framework
-* CSS Shapes
-* Information organization and user experience design
-* Designing 
-
-### Weeks 5 - 9: Programming and Interactivity
-* Drawing and animating on the web with P5.js
-* Interaction
-* P5 and the HTML DOM
-
-### Weeks 10 - 12: Accessing Web Services
-* Accessing Spotify and other web services
-* D3.js (advanced)
-
-### Weeks 13 - 15: Final Project
-* Project planning and management
-* Design research 
-
-### Finals Week, Date TBD
-
 
 ## Policies
 
