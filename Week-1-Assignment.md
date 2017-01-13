@@ -1,6 +1,6 @@
-### [[Reading | Week 1 Reading ]]
+### [[1. Reading | Week 1 Reading ]]
 
-### W3 CSS Cheatsheet
+### 2. W3 CSS Cheatsheet
 
 Work with the group assigned to you in class to write a web-based cheatsheet for the W3 CSS framework topic to which you were assigned. The cheat sheet should:
 
