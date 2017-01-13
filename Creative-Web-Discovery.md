@@ -1,9 +1,12 @@
-## Yasmeen
+## First Class Web Shares
+Interesting sites that caught our attention, imagination and fancy. Things that we would like to learn how to make or communities to which we would like to contribute.  
+
+#### Yasmeen
 [Slavery Footprint.org](http://slaveryfootprint.org/)
 
 ---
 
-## Noelle
+#### Noelle
 
 ---
 
