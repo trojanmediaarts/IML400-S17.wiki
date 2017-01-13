@@ -23,4 +23,4 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 ---
 
 #### Amanda 
-[I like concerts](http://losangeles.ohmyrockness.com)
+[I like concerts](http://dola.com/)
