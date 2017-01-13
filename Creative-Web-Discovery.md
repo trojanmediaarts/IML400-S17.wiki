@@ -7,7 +7,7 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 ---
 
 #### Noelle
-
+[Valaire Band Website](http://valaire.mu)
 ---
 
 #### Alyssa
