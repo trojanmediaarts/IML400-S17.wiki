@@ -12,7 +12,7 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 
 #### Alyssa
 
-https://www.playalterego.com/
+[Alter Ego] (https://www.playalterego.com/)
 
 ---
 
