@@ -1,4 +1,4 @@
-### [[Week 1 Reading | Reading ]]
+### [[Reading | Week 1 Reading ]]
 
 ### W3 CSS Cheatsheet
 
