@@ -24,3 +24,8 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 
 #### Amanda 
 [I like concerts](http://dola.com/)
+
+---
+
+#### Kayla
+[Cartoon Network Studios](https://www.cartoonnetworkstudios.com)
