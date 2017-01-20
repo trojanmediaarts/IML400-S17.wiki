@@ -29,7 +29,7 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 
 #### Kayla
 [Cartoon Network Studios](https://www.cartoonnetworkstudios.com)
-[Design Retrospective](https://www.format.com/2016)
+### [Design Retrospective](https://www.format.com/2016)
 ---
 #### Andrea
 [One Shared House - Interactive Documentary] (http://onesharedhouse.com/)
