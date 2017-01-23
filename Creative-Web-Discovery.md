@@ -24,6 +24,7 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 
 #### Amanda 
 [I like concerts](http://dola.com/)
+[design](http://mtl.redbullmusicacademy.com/)[inspiration](https://www.behance.net/gallery/47361561/Red-Bull-Music-Academy-Montral-CAMPAIGN)
 
 ---
 
