@@ -41,3 +41,9 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 ---
 #### Beatrix
 [WeaveSilk] (http://weavesilk.com/)
+
+---
+
+
+#### Vanessa
+[coming soon]
