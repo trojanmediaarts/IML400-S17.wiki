@@ -40,8 +40,8 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 
 ---
 #### Beatrix
-[WeaveSilk] (http://weavesilk.com/)
-[Distance to Mars] (http://www.distancetomars.com/)
+####[WeaveSilk] (http://weavesilk.com/)
+####[Distance to Mars] (http://www.distancetomars.com/)
 ---
 
 
