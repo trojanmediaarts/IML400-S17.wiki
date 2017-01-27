@@ -3,3 +3,6 @@
 
 ## Vanessa
 [vanessa7583](http://codepen.io/vanessa7583/)
+
+##Kayla 
+[kparedes](https://codepen.io/kparedes/)
