@@ -6,3 +6,6 @@
 
 ##Kayla 
 [kparedes](https://codepen.io/kparedes/)
+
+##Amanda
+[averdadero](https://codepen.io/averdadero/pen/QdpdMJ)
