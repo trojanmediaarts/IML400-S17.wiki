@@ -8,7 +8,7 @@
 [kparedes](https://codepen.io/kparedes/)
 
 ##Amanda
-[averdadero](https://codepen.io/averdadero/pen/QdpdMJ)
+[averdadero](https://codepen.io/averdadero/)
 
 ##Noelle
 [nmbrimble] (http://codepen.io/nmbrimble/)
