@@ -29,6 +29,7 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 
 [this home page is great](http://mvink.com/)
 
+[The part where it just becomes a youtube video is awesome](https://nvite.com/CreativeJam/usccina)
 ---
 
 #### Kayla
