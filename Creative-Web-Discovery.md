@@ -31,6 +31,9 @@ Interesting sites that caught our attention, imagination and fancy. Things that 
 
 [The part where it just becomes a youtube video is awesome](https://nvite.com/CreativeJam/usccina)
 
+[cool design](http://www.veintidosgrados.com/work)
+
+
 ---
 
 #### Kayla
