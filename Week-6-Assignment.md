@@ -17,7 +17,6 @@ Do the following Javascript tutorials
    * Do the Test Yourself exercises at the end of some of the sections.
 
 ## Bonus
-
 If you feel comfortable start trying to implement the magic card trick algorithm in code. Here is a link to some [code](https://gist.github.com/bytezen/524bee0e29b0dca3e583a9c16a680546) that you can copy and paste into Chrome to test.  _Read the comments in the code for instruction._ .  
 
 
