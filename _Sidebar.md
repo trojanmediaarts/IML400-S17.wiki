@@ -13,3 +13,6 @@
 * [[Assignment | Week 1 Assignment]]
 * [[Reading | Week 1 Reading]]
 * [[Resources | Week 1 Resources]]
+
+*Week 6 Assignment*
+* [[ Assignment | Week 6 Assignment ]]
