@@ -4,13 +4,14 @@
 ## Vanessa
 [vanessa7583](http://codepen.io/vanessa7583/)
 
-##Kayla 
+## Kayla 
 [kparedes](https://codepen.io/kparedes/)
 
-##Amanda
+## Amanda
 [averdadero](https://codepen.io/averdadero/)
 
-##Noelle
+## Noelle
 [nmbrimble] (http://codepen.io/nmbrimble/)
 
-## Andrea [fyzikaa](https://codepen.io/fyzikaa/)
+## Andrea 
+[fyzikaa](https://codepen.io/fyzikaa/)
