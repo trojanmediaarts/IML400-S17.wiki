@@ -60,79 +60,7 @@ Your site should be hosted on your Storm account. Exceptions can be granted on a
 Your quiz should be playable by anyone and report the user's results.  This can be done in any way that you choose (text, audio, visual, interactive graphic, ...?)  
 
 
-### deliverable 3: analysis
-
-You must get 10 people to play your quiz and report their results and thoughts to you. For reporting try to assess if your concept is coming across to your user's. 
-
-* If you are trying to provoke were they provoked? 
-* If this is a humorous survey how did the joke play? 
-	* Was it humorous in the ways that you anticipated? 
-	* If not what were the surprises?
-*  Assess the user's experience with the site. 
-	* What were your design and experience goals? 
-	* Were you successful in your goals? 
-	* Reflect on how you were unsuccessful and think about what you would change in a follow-up implementation.
-* Are there other interesting points of analysis that you can think of? 
-
-
 #### Readings
 
 1. [Design Research and Innovation](http://johnnyholland.org/2011/01/design-research-and-innovation-an-interview-with-don-norman/) - An Interview with Don Norman
 2. [Critical making](http://opendesignnow.org/index.php/article/critical-making-matt-ratto/) - Matt Ratto
-
-------
-
-### Week 10: October 30, 2015
-
-#### Discussion (Proposal critique and approval)
-
-1. Proposal presentations and feedback
-2. Reading discussion
-3. Final project review. Expectation, process and delivery.
-4. Thinking through an idea. Motivation, audience, goals. The web as product.
-5. Practical design concepts (scoping, prototyping, iteration, modularity, etc)
-
-#### Workshop
-
-1. One-on-one final project research and discussion
-
-#### Assignments
-
-1. Creative Direction & Design Proposal
-2. Two different user stories based on two different personas from target userbase
-3. Comprehensive Content Outline
-4. Research analysis of technical requirements and technical scope
-
-------
-
-### Week 11: November 6, 2015
-
-#### Discussion (Review & Open Workshop Hours)
-
-1. Five min Proposal presentations
-
-#### Workshop
-
-1. One-on-one proposal reviews and final project workshop
-
-#### Assignments
-
-1. Final Project Landing Page first pass
-	1. Landing page visual design in place
-		* CSS
-		* Fonts
-		* Icons
-		* etc
-	2. Landing page final assets in place
-		* Images
-		* Videos
-		* Sounds
-		* etc
-	3. Working first user experience functionality (landing page only)
-	4. Active links to placeholder locations and/or other sections
-	5. Usability testing. Test your landing page design finding and using real-life approximations to the personas you developed last week. Invite a classmate, friend or family member to use your website.
-		* Did they understand it?
-		* Could they perform the tasks you had prepared for them?
-		* Could they find what they were looking for?
-		* Was it an engaging experience for them?  
-* Write down a brief usability report explaining how your tests informed your design.
