@@ -11,6 +11,10 @@
 
 **[[Quiz Final Project]]**
 
+**[[Visualization Final Project]]**
+
+**[[Interaction Final Project]]**
+
 *Week 1*
 * [[Assignment | Week 1 Assignment]]
 * [[Reading | Week 1 Reading]]
