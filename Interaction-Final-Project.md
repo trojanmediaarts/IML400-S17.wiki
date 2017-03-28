@@ -1,0 +1,5 @@
+##Brief
+Using your creativity, design and programming skills design an interactive drawing application in P5.  Be creative in how you consider a drawing application. For instance, perhaps the application automatically makes images and the user can alter how the images are produced. You could design an adult coloring book that uses vectorized images. The degree of interactivity can be challenged. For instance you could design an interesting drawing algorithm and the interaction is that the user can specify the settings of the drawing application before starting it.
+
+If you are interested in this project storyboard a couple of different concepts. Your storyboards should give an indication of how you anticipate users interacting with the application. You may not have a concrete idea about the type of drawings that the application will produce, but you can document the concepts of your application. For example, I am interested in making a tool that allows the user to create different types of spiraling patterns.
+
