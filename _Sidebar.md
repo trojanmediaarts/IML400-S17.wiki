@@ -11,7 +11,7 @@
 
 **[[Quiz Final Project]]**
 
-**[[Visualization Final Project]]**
+**[[Spotify Visualization Final Project]]**
 
 **[[Interaction Final Project]]**
 
